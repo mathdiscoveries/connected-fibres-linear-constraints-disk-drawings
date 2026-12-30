@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "example",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "spirals",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "square",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pentagon",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "words",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "example_vertices": {
+      "auxiliary": false,
+      "key": "example_vertices",
+      "note": "Interior vertices of the triangulation of Figure 1",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    }
+  }
+}
