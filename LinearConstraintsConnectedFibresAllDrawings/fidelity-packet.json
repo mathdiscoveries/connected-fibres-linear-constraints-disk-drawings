@@ -1,0 +1,568 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "T",
+              "type": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P"
+            },
+            {
+              "binder": "explicit",
+              "name": "noDividingEdge",
+              "type": "LinearConstraintsConnectedFibresAllDrawings.NoDividingEdge T"
+            },
+            {
+              "binder": "explicit",
+              "name": "v",
+              "type": "Fin k → Fin T.n"
+            },
+            {
+              "binder": "explicit",
+              "name": "v_injective",
+              "type": "Function.Injective v"
+            }
+          ],
+          "name": "LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair.mk",
+          "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) →\n      LinearConstraintsConnectedFibresAllDrawings.NoDividingEdge T →\n        (v : Fin k → Fin T.n) → Function.Injective v → LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "T",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair.T",
+          "type": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P"
+        },
+        {
+          "binder": "explicit",
+          "name": "noDividingEdge",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair.noDividingEdge",
+          "type": "LinearConstraintsConnectedFibresAllDrawings.NoDividingEdge T"
+        },
+        {
+          "binder": "explicit",
+          "name": "v",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair.v",
+          "type": "Fin k → Fin T.n"
+        },
+        {
+          "binder": "explicit",
+          "name": "v_injective",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair.v_injective",
+          "type": "Function.Injective v"
+        }
+      ],
+      "kind": "structure",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon → ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon →\n  {k : ℕ} → Submodule ℝ (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Prop",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) {k : ℕ}\n    (U : Submodule ℝ (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane)) =>\n  ∀ u ∈ U,\n    ∃ (p : LinearConstraintsConnectedFibresAllDrawings.Plane),\n      ∀ (l : Fin k), p ∈ LinearConstraintsConnectedFibresAllDrawings.maxFace P (u l)"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.FourCases",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon →\n  {k : ℕ} → Submodule ℝ (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Prop",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) {k : ℕ}\n    (U : Submodule ℝ (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane)) =>\n  Module.finrank ℝ ↥U = 0 ∨\n    (Module.finrank ℝ ↥U = 1 ∧\n        ∃ (u : Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane),\n          U = ℝ ∙ u ∧\n            (∃ p ∈ P.carrier,\n                ∀ (l : Fin k), u l ≠ 0 → p ∈ LinearConstraintsConnectedFibresAllDrawings.maxFace P (u l)) ∧\n              ∃ p ∈ P.carrier,\n                ∀ (l : Fin k), u l ≠ 0 → p ∈ LinearConstraintsConnectedFibresAllDrawings.maxFace P (-u l)) ∨\n      (Module.finrank ℝ ↥U = 2 ∧\n          ∃ (w : Fin k → ℝ),\n            (∀ (l : Fin k), 0 ≤ w l) ∧\n              ∑ l : Fin k, w l = 1 ∧\n                ∀ (u : Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane),\n                  u ∈ U ↔ ∃ (v : LinearConstraintsConnectedFibresAllDrawings.Plane), ∀ (l : Fin k), u l = w l • v) ∨\n        Module.finrank ℝ ↥U = 2 ∧\n          ∃ (X : LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) (Y :\n            LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ),\n            LinearConstraintsConnectedFibresAllDrawings.SquareCoordinates P X Y ∧\n              ∃ (a : Fin k → ℝ) (b : Fin k → ℝ),\n                (∀ (l : Fin k), 0 ≤ a l) ∧\n                  (∀ (l : Fin k), 0 ≤ b l) ∧\n                    ∑ l : Fin k, a l = 1 ∧\n                      ∑ l : Fin k, b l = 1 ∧\n                        ∀ (u : Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane),\n                          u ∈ U ↔\n                            ∃ (σ : ℝ) (τ : ℝ),\n                              ∀ (l : Fin k),\n                                u l =\n                                  (σ * a l) • LinearConstraintsConnectedFibresAllDrawings.linearPart X +\n                                    (τ * b l) • LinearConstraintsConnectedFibresAllDrawings.linearPart Y"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "M",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "one_le",
+              "type": "1 ≤ M"
+            },
+            {
+              "binder": "explicit",
+              "name": "g",
+              "type": "Fin (M + 1) → Fin P.m ⊕ Fin A.T.n"
+            },
+            {
+              "binder": "explicit",
+              "name": "step_ne",
+              "type": "∀ (q : Fin M), g q.castSucc ≠ g q.succ"
+            },
+            {
+              "binder": "explicit",
+              "name": "step_edge",
+              "type": "∀ (q : Fin M), {g q.castSucc, g q.succ} ∈ A.T.complex.faces"
+            },
+            {
+              "binder": "explicit",
+              "name": "start",
+              "type": "Fin P.m"
+            },
+            {
+              "binder": "explicit",
+              "name": "g_zero",
+              "type": "g 0 = Sum.inl start"
+            },
+            {
+              "binder": "explicit",
+              "name": "g_last",
+              "type": "g (Fin.last M) = Sum.inr (A.v i)"
+            },
+            {
+              "binder": "explicit",
+              "name": "avoids",
+              "type": "∀ (q : Fin (M + 1)), g q ≠ Sum.inr (A.v j)"
+            }
+          ],
+          "name": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.mk",
+          "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} →\n      {i j : Fin k} →\n        (M : ℕ) →\n          1 ≤ M →\n            (g : Fin (M + 1) → Fin P.m ⊕ Fin A.T.n) →\n              (∀ (q : Fin M), g q.castSucc ≠ g q.succ) →\n                (∀ (q : Fin M), {g q.castSucc, g q.succ} ∈ A.T.complex.faces) →\n                  (start : Fin P.m) →\n                    g 0 = Sum.inl start →\n                      g (Fin.last M) = Sum.inr (A.v i) →\n                        (∀ (q : Fin (M + 1)), g q ≠ Sum.inr (A.v j)) →\n                          LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "M",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.M",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "one_le",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.one_le",
+          "type": "1 ≤ M"
+        },
+        {
+          "binder": "explicit",
+          "name": "g",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.g",
+          "type": "Fin (M + 1) → Fin P.m ⊕ Fin A.T.n"
+        },
+        {
+          "binder": "explicit",
+          "name": "step_ne",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.step_ne",
+          "type": "∀ (q : Fin M), g q.castSucc ≠ g q.succ"
+        },
+        {
+          "binder": "explicit",
+          "name": "step_edge",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.step_edge",
+          "type": "∀ (q : Fin M), {g q.castSucc, g q.succ} ∈ A.T.complex.faces"
+        },
+        {
+          "binder": "explicit",
+          "name": "start",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.start",
+          "type": "Fin P.m"
+        },
+        {
+          "binder": "explicit",
+          "name": "g_zero",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.g_zero",
+          "type": "g 0 = Sum.inl start"
+        },
+        {
+          "binder": "explicit",
+          "name": "g_last",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.g_last",
+          "type": "g (Fin.last M) = Sum.inr (A.v i)"
+        },
+        {
+          "binder": "explicit",
+          "name": "avoids",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.GuidePath.avoids",
+          "type": "∀ (q : Fin (M + 1)), g q ≠ Sum.inr (A.v j)"
+        }
+      ],
+      "kind": "structure",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.GuidePath",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} → LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k → Fin k → Fin k → Type"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.IsHurewiczFibrationOnto",
+      "type": "{X : Type u₁} → {Z : Type u₂} → [TopologicalSpace X] → [TopologicalSpace Z] → (X → Z) → Set Z → Prop",
+      "value": "fun {X : Type u₁} {Z : Type u₂} [TopologicalSpace X] [TopologicalSpace Z] (p : X → Z) (B : Set Z) =>\n  Continuous p ∧\n    Set.range p = B ∧\n      ∀ (Y : Type u₃) [inst_2 : TopologicalSpace Y] (F : Y × ↑unitInterval → Z) (g : Y → X),\n        Continuous F →\n          (∀ (y : Y × ↑unitInterval), F y ∈ B) →\n            Continuous g →\n              (∀ (y : Y), p (g y) = F (y, 0)) →\n                ∃ (G : Y × ↑unitInterval → X),\n                  Continuous G ∧ (∀ (y : Y), G (y, 0) = g y) ∧ ∀ (y : Y × ↑unitInterval), p (G y) = F y",
+      "value_typed": "fun {X : Type u₁} {Z : Type u₂} [TopologicalSpace X] [TopologicalSpace Z] (p : X → Z) (B : Set Z) =>\n  Continuous p ∧\n    Set.range p = B ∧\n      ∀ (Y : Type u₃) [inst_2 : TopologicalSpace Y] (F : Y × (↑unitInterval : Type) → Z) (g : Y → X),\n        Continuous F →\n          (∀ (y : Y × (↑unitInterval : Type)), F y ∈ B) →\n            Continuous g →\n              (∀ (y : Y), p (g y) = F (y, 0)) →\n                ∃ (G : Y × (↑unitInterval : Type) → X),\n                  Continuous G ∧ (∀ (y : Y), G (y, 0) = g y) ∧ ∀ (y : Y × (↑unitInterval : Type)), p (G y) = F y"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt",
+      "type": "(P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) → Fin P.m → ℝ → Prop",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) (b : Fin P.m) (β : ℝ) =>\n  P.p b ∈\n      LinearConstraintsConnectedFibresAllDrawings.maxFace P (LinearConstraintsConnectedFibresAllDrawings.unitVector β) ∧\n    (LinearConstraintsConnectedFibresAllDrawings.maxFace P\n        (LinearConstraintsConnectedFibresAllDrawings.unitVector β)).Nontrivial"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.IsStrongDeformationRetraction",
+      "type": "{X : Type u} → [TopologicalSpace X] → Set X → (X × ↑unitInterval → X) → Prop",
+      "type_typed": "{X : Type u} → [TopologicalSpace X] → Set X → (X × (↑unitInterval : Type) → X) → Prop",
+      "value": "fun {X : Type u} [TopologicalSpace X] (D : Set X) (H : X × ↑unitInterval → X) =>\n  Continuous H ∧ (∀ (x : X), H (x, 0) = x) ∧ (∀ (x : X), H (x, 1) ∈ D) ∧ ∀ x ∈ D, ∀ (t : ↑unitInterval), H (x, t) = x",
+      "value_typed": "fun {X : Type u} [TopologicalSpace X] (D : Set X) (H : X × (↑unitInterval : Type) → X) =>\n  Continuous H ∧\n    (∀ (x : X), H (x, 0) = x) ∧ (∀ (x : X), H (x, 1) ∈ D) ∧ ∀ x ∈ D, ∀ (t : (↑unitInterval : Type)), H (x, t) = x"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "m",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "three_le",
+              "type": "3 ≤ m"
+            },
+            {
+              "binder": "explicit",
+              "name": "p",
+              "type": "Fin m → LinearConstraintsConnectedFibresAllDrawings.Plane"
+            },
+            {
+              "binder": "explicit",
+              "name": "p_injective",
+              "type": "Function.Injective p"
+            },
+            {
+              "binder": "explicit",
+              "name": "counterclockwise",
+              "type": "∀ (i j l : Fin m), i < j → j < l → 0 ≤ LinearConstraintsConnectedFibresAllDrawings.signedArea (p i) (p j) (p l)"
+            },
+            {
+              "binder": "explicit",
+              "name": "not_collinear",
+              "type": "∃ (i : Fin m) (j : Fin m) (l : Fin m), LinearConstraintsConnectedFibresAllDrawings.signedArea (p i) (p j) (p l) ≠ 0"
+            }
+          ],
+          "name": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.mk",
+          "type": "(m : ℕ) →\n  3 ≤ m →\n    (p : Fin m → LinearConstraintsConnectedFibresAllDrawings.Plane) →\n      Function.Injective p →\n        (∀ (i j l : Fin m),\n            i < j → j < l → 0 ≤ LinearConstraintsConnectedFibresAllDrawings.signedArea (p i) (p j) (p l)) →\n          (∃ (i : Fin m) (j : Fin m) (l : Fin m),\n              LinearConstraintsConnectedFibresAllDrawings.signedArea (p i) (p j) (p l) ≠ 0) →\n            LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "m",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.m",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "three_le",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.three_le",
+          "type": "3 ≤ m"
+        },
+        {
+          "binder": "explicit",
+          "name": "p",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.p",
+          "type": "Fin m → LinearConstraintsConnectedFibresAllDrawings.Plane"
+        },
+        {
+          "binder": "explicit",
+          "name": "p_injective",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.p_injective",
+          "type": "Function.Injective p"
+        },
+        {
+          "binder": "explicit",
+          "name": "counterclockwise",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.counterclockwise",
+          "type": "∀ (i j l : Fin m), i < j → j < l → 0 ≤ LinearConstraintsConnectedFibresAllDrawings.signedArea (p i) (p j) (p l)"
+        },
+        {
+          "binder": "explicit",
+          "name": "not_collinear",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.not_collinear",
+          "type": "∃ (i : Fin m) (j : Fin m) (l : Fin m), LinearConstraintsConnectedFibresAllDrawings.signedArea (p i) (p j) (p l) ≠ 0"
+        }
+      ],
+      "kind": "structure",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.carrier",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon → Set LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) => (convexHull ℝ) (Set.range P.p)",
+      "value_typed": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) =>\n  (convexHull ℝ :\n      Set LinearConstraintsConnectedFibresAllDrawings.Plane → Set LinearConstraintsConnectedFibresAllDrawings.Plane)\n    (Set.range P.p)"
+    },
+    {
+      "equations": [
+        {
+          "name": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next.eq_1",
+          "statement": "∀ (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) (q : Fin P.m), P.next q = ⟨((↑q : ℕ) + 1) % P.m, ⋯⟩"
+        }
+      ],
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next",
+      "type": "(P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) → Fin P.m → Fin P.m",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) (q : Fin P.m) => ⟨(↑q + 1) % P.m, ⋯⟩",
+      "value_typed": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) (q : Fin P.m) => ⟨((↑q : ℕ) + 1) % P.m, ⋯⟩"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.NoDividingEdge",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P → Prop",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon}\n    (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) =>\n  ∀ (q r : Fin P.m), q ≠ r → {Sum.inl q, Sum.inl r} ∈ T.complex.faces → r = P.next q ∨ q = P.next r"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "type": "Type",
+      "value": "EuclideanSpace ℝ (Fin 2)"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.SquareCoordinates",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon →\n  (LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) →\n    (LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) → Prop",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon)\n    (X Y : LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) =>\n  Set.BijOn (fun (p : LinearConstraintsConnectedFibresAllDrawings.Plane) => (X p, Y p)) P.carrier\n    (Set.Icc 0 1 ×ˢ Set.Icc 0 1)",
+      "value_typed": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon)\n    (X Y : LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) =>\n  Set.BijOn\n    (fun (p : LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n      ((X : LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ) p,\n        (Y : LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ) p))\n    P.carrier (Set.Icc 0 1 ×ˢ Set.Icc 0 1)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "n",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "complex",
+              "type": "AbstractSimplicialComplex (Fin P.m ⊕ Fin n)"
+            },
+            {
+              "binder": "explicit",
+              "name": "boundary_edge",
+              "type": "∀ (q : Fin P.m), {Sum.inl q, Sum.inl (P.next q)} ∈ complex.faces"
+            },
+            {
+              "binder": "explicit",
+              "name": "isDisk",
+              "type": "∃ (h : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) ≃ₜ ↑(Metric.closedBall 0 1)), ∀ (t : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex)), ‖↑(h t)‖ = 1 ↔ ∃ (q : Fin P.m), ∀ (v : Fin P.m ⊕ Fin n), v ≠ Sum.inl q → v ≠ Sum.inl (P.next q) → ↑t v = 0",
+              "type_typed": "∃ (h : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) : Type) ≃ₜ (↑(Metric.closedBall 0 1) : Type)), ∀ (t : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) : Type)), ‖(↑((h : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) : Type) → (↑(Metric.closedBall 0 1) : Type)) t) : LinearConstraintsConnectedFibresAllDrawings.Plane)‖ = 1 ↔ ∃ (q : Fin P.m), ∀ (v : Fin P.m ⊕ Fin n), v ≠ Sum.inl q → v ≠ Sum.inl (P.next q) → (↑t : Fin P.m ⊕ Fin n → ℝ) v = 0"
+            }
+          ],
+          "name": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.mk",
+          "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  (n : ℕ) →\n    (complex : AbstractSimplicialComplex (Fin P.m ⊕ Fin n)) →\n      (∀ (q : Fin P.m), {Sum.inl q, Sum.inl (P.next q)} ∈ complex.faces) →\n        (∃ (h : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) ≃ₜ ↑(Metric.closedBall 0 1)),\n            ∀ (t : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex)),\n              ‖↑(h t)‖ = 1 ↔\n                ∃ (q : Fin P.m), ∀ (v : Fin P.m ⊕ Fin n), v ≠ Sum.inl q → v ≠ Sum.inl (P.next q) → ↑t v = 0) →\n          LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "n",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.n",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "complex",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.complex",
+          "type": "AbstractSimplicialComplex (Fin P.m ⊕ Fin n)"
+        },
+        {
+          "binder": "explicit",
+          "name": "boundary_edge",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.boundary_edge",
+          "type": "∀ (q : Fin P.m), {Sum.inl q, Sum.inl (P.next q)} ∈ complex.faces"
+        },
+        {
+          "binder": "explicit",
+          "name": "isDisk",
+          "projection": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.isDisk",
+          "type": "∃ (h : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) ≃ₜ ↑(Metric.closedBall 0 1)), ∀ (t : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex)), ‖↑(h t)‖ = 1 ↔ ∃ (q : Fin P.m), ∀ (v : Fin P.m ⊕ Fin n), v ≠ Sum.inl q → v ≠ Sum.inl (P.next q) → ↑t v = 0",
+          "type_typed": "∃ (h : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) : Type) ≃ₜ (↑(Metric.closedBall 0 1) : Type)), ∀ (t : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) : Type)), ‖(↑((h : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace complex) : Type) → (↑(Metric.closedBall 0 1) : Type)) t) : LinearConstraintsConnectedFibresAllDrawings.Plane)‖ = 1 ↔ ∃ (q : Fin P.m), ∀ (v : Fin P.m ⊕ Fin n), v ≠ Sum.inl q → v ≠ Sum.inl (P.next q) → (↑t : Fin P.m ⊕ Fin n → ℝ) v = 0"
+        }
+      ],
+      "kind": "structure",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon → Type"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.argumentNear",
+      "type": "ℝ → LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ",
+      "value": "fun (θ : ℝ) (w : LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n  θ +\n    LinearConstraintsConnectedFibresAllDrawings.signedAngle (LinearConstraintsConnectedFibresAllDrawings.unitVector θ) w"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.coefficientTuple",
+      "type": "{k s : ℕ} →\n  ((Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) →\n    Fin s → Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "value": "fun {k s : ℕ} (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) (a : Fin s)\n    (l : Fin k) =>\n  WithLp.toLp 2 fun (c : Fin 2) => L (Pi.single l (EuclideanSpace.single c 1)) a",
+      "value_typed": "fun {k s : ℕ} (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) (a : Fin s)\n    (l : Fin k) =>\n  WithLp.toLp 2 fun (c : Fin 2) =>\n    (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Fin s → ℝ)\n      (Pi.single l (EuclideanSpace.single c 1)) a"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.constraintBase",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon →\n  {k s : ℕ} → ((Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) → Set (Fin s → ℝ)",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) {k s : ℕ}\n    (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) =>\n  ⇑L '' {z : Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane | ∀ (l : Fin k), z l ∈ interior P.carrier}",
+      "value_typed": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) {k s : ℕ}\n    (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) =>\n  (⇑L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Fin s → ℝ) ''\n    {z : Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane | ∀ (l : Fin k), z l ∈ interior P.carrier}"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.constraintMap",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k s : ℕ} →\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) →\n      ((Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) →\n        ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) → Fin s → ℝ",
+      "type_typed": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k s : ℕ} →\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) →\n      ((Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) →\n        (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type) → Fin s → ℝ",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k s : ℕ}\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k)\n    (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ)\n    (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)) =>\n  L fun (l : Fin k) => ↑x (A.v l)",
+      "value_typed": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k s : ℕ}\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k)\n    (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ)\n    (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) =>\n  (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Fin s → ℝ) fun (l : Fin k) =>\n    (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v l)"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.directedDrawings",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) →\n      Fin k →\n        Fin k →\n          LinearConstraintsConnectedFibresAllDrawings.Plane →\n            Set ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)",
+      "type_typed": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) →\n      Fin k →\n        Fin k →\n          LinearConstraintsConnectedFibresAllDrawings.Plane →\n            Set (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k : ℕ}\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (i j : Fin k)\n    (ν : LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n  {x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) | 0 < inner ℝ ν (↑x (A.v i) - ↑x (A.v j))}",
+      "value_typed": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k : ℕ}\n    (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (i j : Fin k)\n    (ν : LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n  {x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type) |\n    0 <\n      inner ℝ ν\n        ((↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v i) -\n          (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v j))}"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.drawingMap",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) →\n    (Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) →\n      ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex) →\n        LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "type_typed": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) →\n    (Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) →\n      (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex) : Type) →\n        LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon}\n    (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P)\n    (x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane)\n    (t : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex)) =>\n  ∑ v : Fin P.m ⊕ Fin T.n, ↑t v • LinearConstraintsConnectedFibresAllDrawings.vertexPosition T x v",
+      "value_typed": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon}\n    (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P)\n    (x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane)\n    (t : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex) : Type)) =>\n  ∑ v : Fin P.m ⊕ Fin T.n,\n    (↑t : Fin P.m ⊕ Fin T.n → ℝ) v • LinearConstraintsConnectedFibresAllDrawings.vertexPosition T x v"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.drawingSpace",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) →\n    Set (Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane)",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon}\n    (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) =>\n  {x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane |\n    (∀ (i : Fin T.n), x i ∈ interior P.carrier) ∧\n      ∃ (h : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex) ≃ₜ ↑P.carrier),\n        ∀ (t : ↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex)),\n          ↑(h t) = LinearConstraintsConnectedFibresAllDrawings.drawingMap T x t}",
+      "value_typed": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon}\n    (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) =>\n  {x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane |\n    (∀ (i : Fin T.n), x i ∈ interior P.carrier) ∧\n      ∃ (h : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex) : Type) ≃ₜ (↑P.carrier : Type)),\n        ∀ (t : (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex) : Type)),\n          (↑((h :\n                    (↑(LinearConstraintsConnectedFibresAllDrawings.underlyingSpace T.complex) : Type) →\n                      (↑P.carrier : Type))\n                  t) :\n              LinearConstraintsConnectedFibresAllDrawings.Plane) =\n            LinearConstraintsConnectedFibresAllDrawings.drawingMap T x t}"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.linearPart",
+      "type": "(LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) → LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "value": "fun (X : LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) =>\n  WithLp.toLp 2 fun (c : Fin 2) => X.linear (EuclideanSpace.single c 1)",
+      "value_typed": "fun (X : LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ) =>\n  WithLp.toLp 2 fun (c : Fin 2) =>\n    (X.linear : LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ) (EuclideanSpace.single c 1)"
+    },
+    {
+      "equations": [
+        {
+          "name": "LinearConstraintsConnectedFibresAllDrawings.maxFace.eq_1",
+          "statement": "∀ (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) (u : LinearConstraintsConnectedFibresAllDrawings.Plane), LinearConstraintsConnectedFibresAllDrawings.maxFace P u = {p : LinearConstraintsConnectedFibresAllDrawings.Plane | p ∈ P.carrier ∧ ∀ q ∈ P.carrier, inner ℝ u q ≤ inner ℝ u p}"
+        }
+      ],
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.maxFace",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon →\n  LinearConstraintsConnectedFibresAllDrawings.Plane → Set LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "value": "fun (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon)\n    (u : LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n  {p : LinearConstraintsConnectedFibresAllDrawings.Plane | p ∈ P.carrier ∧ ∀ q ∈ P.carrier, inner ℝ u q ≤ inner ℝ u p}"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.rowSpace",
+      "type": "{k s : ℕ} →\n  ((Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) →\n    Submodule ℝ (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane)",
+      "value": "fun {k s : ℕ} (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ) =>\n  Submodule.span ℝ (Set.range (LinearConstraintsConnectedFibresAllDrawings.coefficientTuple L))"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.signedAngle",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.Plane → LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ",
+      "value": "fun (a b : LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n  { re := a.ofLp 0 * b.ofLp 0 + a.ofLp 1 * b.ofLp 1, im := a.ofLp 0 * b.ofLp 1 - a.ofLp 1 * b.ofLp 0 }.arg"
+    },
+    {
+      "equations": [
+        {
+          "name": "LinearConstraintsConnectedFibresAllDrawings.signedArea.eq_1",
+          "statement": "∀ (p q r : LinearConstraintsConnectedFibresAllDrawings.Plane), LinearConstraintsConnectedFibresAllDrawings.signedArea p q r = (q.ofLp 0 - p.ofLp 0) * (r.ofLp 1 - p.ofLp 1) - (q.ofLp 1 - p.ofLp 1) * (r.ofLp 0 - p.ofLp 0)"
+        }
+      ],
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.signedArea",
+      "type": "LinearConstraintsConnectedFibresAllDrawings.Plane →\n  LinearConstraintsConnectedFibresAllDrawings.Plane → LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ",
+      "value": "fun (p q r : LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n  (q.ofLp 0 - p.ofLp 0) * (r.ofLp 1 - p.ofLp 1) - (q.ofLp 1 - p.ofLp 1) * (r.ofLp 0 - p.ofLp 0)"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.totalTurn",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} →\n      {i j : Fin k} →\n        LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j →\n          ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) → ℝ",
+      "type_typed": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} →\n      {i j : Fin k} →\n        LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j →\n          (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type) → ℝ",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k : ℕ}\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} {i j : Fin k}\n    (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j)\n    (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)) =>\n  ∑ q : Fin γ.M,\n    LinearConstraintsConnectedFibresAllDrawings.signedAngle\n      (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T (↑x) (γ.g q.castSucc) - ↑x (A.v j))\n      (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T (↑x) (γ.g q.succ) - ↑x (A.v j))",
+      "value_typed": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k : ℕ}\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} {i j : Fin k}\n    (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j)\n    (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) =>\n  ∑ q : Fin γ.M,\n    LinearConstraintsConnectedFibresAllDrawings.signedAngle\n      (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T\n          (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (γ.g q.castSucc) -\n        (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v j))\n      (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T\n          (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (γ.g q.succ) -\n        (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v j))"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.underlyingSpace",
+      "type": "{V : Type} → [Fintype V] → AbstractSimplicialComplex V → Set (V → ℝ)",
+      "value": "fun {V : Type} [Fintype V] (K : AbstractSimplicialComplex V) =>\n  {t : V → ℝ | (∀ (v : V), 0 ≤ t v) ∧ ∑ v : V, t v = 1 ∧ ∃ f ∈ K.faces, ∀ v ∉ f, t v = 0}"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.unitVector",
+      "type": "ℝ → LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "value": "fun (θ : ℝ) => !₂[Real.cos θ, Real.sin θ]"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.vertexPosition",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P) →\n    (Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) →\n      Fin P.m ⊕ Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon}\n    (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P)\n    (x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) =>\n  Sum.elim P.p x"
+    },
+    {
+      "kind": "def",
+      "name": "LinearConstraintsConnectedFibresAllDrawings.windingFunction",
+      "type": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} →\n      {i j : Fin k} →\n        LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j →\n          ℝ → (Fin P.m → ℝ) → ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) → ℝ",
+      "type_typed": "{P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} →\n  {k : ℕ} →\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} →\n      {i j : Fin k} →\n        LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j →\n          ℝ → (Fin P.m → ℝ) → (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type) → ℝ",
+      "value": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k : ℕ}\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} {i j : Fin k}\n    (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j) (α₀ : ℝ) (β : Fin P.m → ℝ)\n    (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)) =>\n  (LinearConstraintsConnectedFibresAllDrawings.totalTurn γ x -\n        LinearConstraintsConnectedFibresAllDrawings.argumentNear α₀ (↑x (A.v i) - ↑x (A.v j)) +\n      LinearConstraintsConnectedFibresAllDrawings.argumentNear (β γ.start) (P.p γ.start - ↑x (A.v j))) /\n    (2 * Real.pi)",
+      "value_typed": "fun {P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon} {k : ℕ}\n    {A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k} {i j : Fin k}\n    (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j) (α₀ : ℝ) (β : Fin P.m → ℝ)\n    (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) =>\n  (LinearConstraintsConnectedFibresAllDrawings.totalTurn γ x -\n        LinearConstraintsConnectedFibresAllDrawings.argumentNear α₀\n          ((↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v i) -\n            (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v j)) +\n      LinearConstraintsConnectedFibresAllDrawings.argumentNear (β γ.start)\n        (P.p γ.start - (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v j))) /\n    (2 * Real.pi)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "LinearConstraintsConnectedFibresAllDrawings.linear_constraints_connected_fibres",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "LinearConstraintsConnectedFibresAllDrawings.linear_constraints_connected_fibres",
+      "details": [
+        "Set.encard"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "LinearConstraintsConnectedFibresAllDrawings.windingFunction",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ",
+        "Nat.cast : ℕ → ℕ∞",
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "LinearConstraintsConnectedFibresAllDrawings.linear_constraints_connected_fibres",
+      "statement": "∀ (k s : ℕ), 1 ≤ k → 1 ≤ s → ∀ (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ), [∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (C : Set (Fin s → ℝ)), Convex ℝ C → LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' C = ∅ ∨ ContractibleSpace ↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' C), ∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (c : Fin s → ℝ), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c} = ∅ ∨ IsConnected (LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}), LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L), LinearConstraintsConnectedFibresAllDrawings.FourCases P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L)].TFAE ∧ (LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L) → ∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), (∃ (R : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) × ↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) → ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)), Continuous R ∧ (∀ (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)) (z : ↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L)), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L (R (x, z)) = ↑z) ∧ ∀ (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)) (z : ↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L)), ↑z = LinearConstraintsConnectedFibresAllDrawings.constraintMap A L x → R (x, z) = x) ∧ LinearConstraintsConnectedFibresAllDrawings.IsHurewiczFibrationOnto (LinearConstraintsConnectedFibresAllDrawings.constraintMap A L) (LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) ∧ ∃ (σ : ↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) → ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)), Continuous σ ∧ (∀ (z : ↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L)), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L (σ z) = ↑z) ∧ (∃ (H : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) × ↑unitInterval → ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)), LinearConstraintsConnectedFibresAllDrawings.IsStrongDeformationRetraction (Set.range σ) H ∧ ∀ (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)) (t : ↑unitInterval), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L (H (x, t)) = LinearConstraintsConnectedFibresAllDrawings.constraintMap A L x) ∧ ∀ (S : Set ↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L)), ∃ (H : ↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' Subtype.val '' S) × ↑unitInterval → ↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' Subtype.val '' S)), LinearConstraintsConnectedFibresAllDrawings.IsStrongDeformationRetraction {x : ↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' Subtype.val '' S) | ↑x ∈ σ '' S} H) ∧ (¬LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L) → ∃ (i : Fin k) (j : Fin k) (ν : LinearConstraintsConnectedFibresAllDrawings.Plane) (W : Set (Fin s → ℝ)), i ≠ j ∧ ‖ν‖ = 1 ∧ W.Nonempty ∧ (∃ (O : Set (Fin s → ℝ)), IsOpen O ∧ W = O ∩ Set.range ⇑L) ∧ (∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L x ∈ W → 0 < inner ℝ ν (↑x (A.v i) - ↑x (A.v j))) ∧ (∃ (β : Fin P.m → ℝ), ∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) ∧ (∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), Nonempty (LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j)) ∧ (∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j) (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)) (q : Fin γ.M), ↑x (A.v j) ∉ segment ℝ (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T (↑x) (γ.g q.castSucc)) (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T (↑x) (γ.g q.succ))) ∧ (∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), (∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), ContinuousOn (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β) (LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν) ∧ (∀ x ∈ LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν, ∃ (z : ℤ), LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β x = ↑z) ∧ (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β '' LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν).encard ≤ ↑A.T.n) ∧ ∀ (γ γ' : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), ∃ (d : ℝ), ∀ x ∈ LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν, LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β x - LinearConstraintsConnectedFibresAllDrawings.windingFunction γ' α₀ β x = d) ∧ (∀ (N : ℕ), 1 ≤ N → ∃ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), ↑A.T.n ≤ 16 * ↑N + (4 + 4 * ↑k + ↑P.m * (↑P.m - 3) / 2) ∧ ∀ c ∈ W, (∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), ↑N ≤ (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β '' LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}).encard) ∧ ↑N ≤ ENat.card (ConnectedComponents ↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}))) ∧ ∃ (O : Set (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane)), IsOpen O ∧ O.Nonempty ∧ (∀ y ∈ O, ∀ (l : Fin k), y l ∈ interior P.carrier) ∧ W = ⇑L '' O ∧ ∀ (N n : ℕ), 1 ≤ N → k + 4 * N ≤ n + 3 → ∃ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), A.T.n = n ∧ (∀ y ∈ O, ∃ (X : Fin N → ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T)), (∀ (a : Fin N) (l : Fin k), ↑(X a) (A.v l) = y l) ∧ ∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), Function.Injective fun (a : Fin N) => LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β (X a)) ∧ ∀ c ∈ W, (∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), ↑N ≤ (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β '' LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}).encard) ∧ ↑N ≤ ENat.card (ConnectedComponents ↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}))) ∧ ((∀ (Q : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon), LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces Q (LinearConstraintsConnectedFibresAllDrawings.rowSpace L)) ↔ ∃ (A : LinearConstraintsConnectedFibresAllDrawings.Plane →ₗ[ℝ] Fin s → ℝ) (w : Fin k → ℝ), (∀ (l : Fin k), 0 ≤ w l) ∧ ∑ l : Fin k, w l = 1 ∧ ∀ (z : Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane), L z = A (∑ l : Fin k, w l • z l)) ∧ ∀ (X Y : LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ), LinearConstraintsConnectedFibresAllDrawings.SquareCoordinates P X Y → ∀ (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P), LinearConstraintsConnectedFibresAllDrawings.NoDividingEdge T → ∀ (v w : Fin T.n), v ≠ w → LinearConstraintsConnectedFibresAllDrawings.IsHurewiczFibrationOnto (fun (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace T)) => (X (↑x v), Y (↑x w))) (Set.Ioo 0 1 ×ˢ Set.Ioo 0 1) ∧ ∀ c ∈ Set.Ioo 0 1 ×ˢ Set.Ioo 0 1, ContractibleSpace ↑((fun (x : ↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace T)) => (X (↑x v), Y (↑x w))) ⁻¹' {c})",
+      "statement_sha256": "6a7acccf6f586eef544913f7db91bc895896d1efea65ff0bcf30d9ff05414b3d",
+      "statement_typed": "∀ (k s : ℕ), 1 ≤ k → 1 ≤ s → ∀ (P : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon) (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) →ₗ[ℝ] Fin s → ℝ), [∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (C : Set (Fin s → ℝ)), Convex ℝ C → LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' C = ∅ ∨ ContractibleSpace (↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' C) : Type), ∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (c : Fin s → ℝ), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c} = ∅ ∨ IsConnected (LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}), LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L), LinearConstraintsConnectedFibresAllDrawings.FourCases P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L)].TFAE ∧ (LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L) → ∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), (∃ (R : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type) × (↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) : Type) → (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)), Continuous R ∧ (∀ (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) (z : (↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) : Type)), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L (R (x, z)) = (↑z : Fin s → ℝ)) ∧ ∀ (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) (z : (↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) : Type)), (↑z : Fin s → ℝ) = LinearConstraintsConnectedFibresAllDrawings.constraintMap A L x → R (x, z) = x) ∧ LinearConstraintsConnectedFibresAllDrawings.IsHurewiczFibrationOnto (LinearConstraintsConnectedFibresAllDrawings.constraintMap A L) (LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) ∧ ∃ (σ : (↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) : Type) → (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)), Continuous σ ∧ (∀ (z : (↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) : Type)), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L (σ z) = (↑z : Fin s → ℝ)) ∧ (∃ (H : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type) × (↑unitInterval : Type) → (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)), LinearConstraintsConnectedFibresAllDrawings.IsStrongDeformationRetraction (Set.range σ) H ∧ ∀ (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) (t : (↑unitInterval : Type)), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L (H (x, t)) = LinearConstraintsConnectedFibresAllDrawings.constraintMap A L x) ∧ ∀ (S : Set (↑(LinearConstraintsConnectedFibresAllDrawings.constraintBase P L) : Type)), ∃ (H : (↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' Subtype.val '' S) : Type) × (↑unitInterval : Type) → (↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' Subtype.val '' S) : Type)), LinearConstraintsConnectedFibresAllDrawings.IsStrongDeformationRetraction {x : (↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' Subtype.val '' S) : Type) | (↑x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) ∈ σ '' S} H) ∧ (¬LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces P (LinearConstraintsConnectedFibresAllDrawings.rowSpace L) → ∃ (i : Fin k) (j : Fin k) (ν : LinearConstraintsConnectedFibresAllDrawings.Plane) (W : Set (Fin s → ℝ)), i ≠ j ∧ ‖ν‖ = 1 ∧ W.Nonempty ∧ (∃ (O : Set (Fin s → ℝ)), IsOpen O ∧ W = O ∩ Set.range (⇑L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Fin s → ℝ)) ∧ (∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)), LinearConstraintsConnectedFibresAllDrawings.constraintMap A L x ∈ W → 0 < inner ℝ ν ((↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v i) - (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v j))) ∧ (∃ (β : Fin P.m → ℝ), ∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) ∧ (∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), Nonempty (LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j)) ∧ (∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k) (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j) (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)) (q : Fin γ.M), (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v j) ∉ segment ℝ (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (γ.g q.castSucc)) (LinearConstraintsConnectedFibresAllDrawings.vertexPosition A.T (↑x : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (γ.g q.succ))) ∧ (∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), (∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), ContinuousOn (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β) (LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν) ∧ (∀ x ∈ LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν, ∃ (z : ℤ), LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β x = (↑z : ℝ)) ∧ (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β '' LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν).encard ≤ (↑A.T.n : ℕ∞)) ∧ ∀ (γ γ' : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), ∃ (d : ℝ), ∀ x ∈ LinearConstraintsConnectedFibresAllDrawings.directedDrawings A i j ν, LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β x - LinearConstraintsConnectedFibresAllDrawings.windingFunction γ' α₀ β x = d) ∧ (∀ (N : ℕ), 1 ≤ N → ∃ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), (↑A.T.n : ℝ) ≤ 16 * (↑N : ℝ) + (4 + 4 * (↑k : ℝ) + (↑P.m : ℝ) * ((↑P.m : ℝ) - 3) / 2) ∧ ∀ c ∈ W, (∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), (↑N : ℕ∞) ≤ (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β '' LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}).encard) ∧ (↑N : ℕ∞) ≤ ENat.card (ConnectedComponents (↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}) : Type))) ∧ ∃ (O : Set (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane)), IsOpen O ∧ O.Nonempty ∧ (∀ y ∈ O, ∀ (l : Fin k), y l ∈ interior P.carrier) ∧ W = (⇑L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Fin s → ℝ) '' O ∧ ∀ (N n : ℕ), 1 ≤ N → k + 4 * N ≤ n + 3 → ∃ (A : LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair P k), A.T.n = n ∧ (∀ y ∈ O, ∃ (X : Fin N → (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace A.T) : Type)), (∀ (a : Fin N) (l : Fin k), (↑(X a) : Fin A.T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) (A.v l) = y l) ∧ ∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), Function.Injective fun (a : Fin N) => LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β (X a)) ∧ ∀ c ∈ W, (∀ (α₀ : ℝ) (β : Fin P.m → ℝ), LinearConstraintsConnectedFibresAllDrawings.unitVector α₀ = ν → (∀ (b : Fin P.m), LinearConstraintsConnectedFibresAllDrawings.IsSideNormalAt P b (β b)) → ∀ (γ : LinearConstraintsConnectedFibresAllDrawings.GuidePath A i j), (↑N : ℕ∞) ≤ (LinearConstraintsConnectedFibresAllDrawings.windingFunction γ α₀ β '' LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}).encard) ∧ (↑N : ℕ∞) ≤ ENat.card (ConnectedComponents (↑(LinearConstraintsConnectedFibresAllDrawings.constraintMap A L ⁻¹' {c}) : Type))) ∧ ((∀ (Q : LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon), LinearConstraintsConnectedFibresAllDrawings.CommonMaxFaces Q (LinearConstraintsConnectedFibresAllDrawings.rowSpace L)) ↔ ∃ (A : LinearConstraintsConnectedFibresAllDrawings.Plane →ₗ[ℝ] Fin s → ℝ) (w : Fin k → ℝ), (∀ (l : Fin k), 0 ≤ w l) ∧ ∑ l : Fin k, w l = 1 ∧ ∀ (z : Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane), (L : (Fin k → LinearConstraintsConnectedFibresAllDrawings.Plane) → Fin s → ℝ) z = (A : LinearConstraintsConnectedFibresAllDrawings.Plane → Fin s → ℝ) (∑ l : Fin k, w l • z l)) ∧ ∀ (X Y : LinearConstraintsConnectedFibresAllDrawings.Plane →ᵃ[ℝ] ℝ), LinearConstraintsConnectedFibresAllDrawings.SquareCoordinates P X Y → ∀ (T : LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk P), LinearConstraintsConnectedFibresAllDrawings.NoDividingEdge T → ∀ (v w : Fin T.n), v ≠ w → LinearConstraintsConnectedFibresAllDrawings.IsHurewiczFibrationOnto (fun (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace T) : Type)) => ((X : LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ) ((↑x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) v), (Y : LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ) ((↑x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) w))) (Set.Ioo 0 1 ×ˢ Set.Ioo 0 1) ∧ ∀ c ∈ Set.Ioo 0 1 ×ˢ Set.Ioo 0 1, ContractibleSpace (↑((fun (x : (↑(LinearConstraintsConnectedFibresAllDrawings.drawingSpace T) : Type)) => ((X : LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ) ((↑x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) v), (Y : LinearConstraintsConnectedFibresAllDrawings.Plane → ℝ) ((↑x : Fin T.n → LinearConstraintsConnectedFibresAllDrawings.Plane) w))) ⁻¹' {c}) : Type)"
+    }
+  ]
+}

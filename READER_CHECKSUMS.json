@@ -1,0 +1,486 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "03cdf77dbd75499992fdfce18047444b0195a9f36ce938163205fb6779b1a848",
+      "source_lines": 10,
+      "reader_sha256": "ba63378da5c6e20cc79499ccfdcc5cd2716388dc287b6803a92144d4a845c846",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/AllPolygons.lean",
+      "source_sha256": "87f0951bbe7aed4027f8e2dfd121722d12bc9f06b720dcd10876a56fef971766",
+      "source_lines": 221,
+      "reader_sha256": "87f0951bbe7aed4027f8e2dfd121722d12bc9f06b720dcd10876a56fef971766",
+      "reader_lines": 221,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7c73ad790e2b9050263907a9a4bbaf85ec4cd2a6c6e07de94a7c715b64ef7f9f",
+      "dossier_code_sha256": "b4e13703167c13a7bea255cd4c7e706ea1489b951f7df789bfb86976d57f3e41",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/Fibres.lean",
+      "source_sha256": "0271fbebd9a8018645d9de01cdd1a60f1a987c884ad6828f437e181c662605d3",
+      "source_lines": 353,
+      "reader_sha256": "0271fbebd9a8018645d9de01cdd1a60f1a987c884ad6828f437e181c662605d3",
+      "reader_lines": 353,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "32482791d0dbb0443810d2a4ce09d2cff62eae9e3767c78718f9a8f2304794c5",
+      "dossier_code_sha256": "92c70cdd461cd587395073fa56e66f2573d34c87a17fddb59f3be8134ddad223",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "mod_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/Geo.lean",
+      "source_sha256": "2f6d29de78a257a748cef5f2a12fbee93826cae317b2511c18ebe4e6f11526d7",
+      "source_lines": 831,
+      "reader_sha256": "2f6d29de78a257a748cef5f2a12fbee93826cae317b2511c18ebe4e6f11526d7",
+      "reader_lines": 831,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6921ad44fb6ff5611bfe265c755a66705235413ea0b99506f867b4a343de5f2b",
+      "dossier_code_sha256": "967495331c46c8010e898b84ec3d7d69f921ca6386b41a5ace59d8bc4ae72c91",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          265,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          363,
+          false,
+          "decl_doc"
+        ],
+        [
+          369,
+          false,
+          "decl_doc"
+        ],
+        [
+          572,
+          false,
+          "decl_doc"
+        ],
+        [
+          705,
+          false,
+          "decl_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          720,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/Spiral.lean",
+      "source_sha256": "e9ad0b09ec88e8ffa19a1e9ec11cce5d7f556877fc0f3414b85e7cf59150160b",
+      "source_lines": 420,
+      "reader_sha256": "e9ad0b09ec88e8ffa19a1e9ec11cce5d7f556877fc0f3414b85e7cf59150160b",
+      "reader_lines": 420,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "e5bc9202d8a650439af479ad159abfcd895a5adcc355d0b21d671ea9ae941e18",
+      "dossier_code_sha256": "92da4ccfd862dac5cbf72b6d6e4939902cf60fc656e900470b6849b97d499830",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "mod_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "mod_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "mod_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "mod_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          298,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/Tilt.lean",
+      "source_sha256": "d7f79968a20ca659f4c2c56e18541f9e46b33f0f7be70f6e605a2b3c3c472136",
+      "source_lines": 309,
+      "reader_sha256": "d7f79968a20ca659f4c2c56e18541f9e46b33f0f7be70f6e605a2b3c3c472136",
+      "reader_lines": 309,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "2c2896365807b214554161acf3035781d501c4dc01509ec5e6215c5d88f3e8c1",
+      "dossier_code_sha256": "38e63cdc913ef8d7c8427608db83242a4dba0fc76f21f09148d3e326cdc017f7",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/Winding.lean",
+      "source_sha256": "6b4145b04f78fb72d5202f13466b403925025fd9181f0531b6b718daa6af19f1",
+      "source_lines": 481,
+      "reader_sha256": "6b4145b04f78fb72d5202f13466b403925025fd9181f0531b6b718daa6af19f1",
+      "reader_lines": 481,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "74b50ad1980b32c75bfbd8332028bed9003a7b21fd621ae0ff97296c7a681205",
+      "dossier_code_sha256": "0019075b3c37b404109ee86f600ac9c5492e6befa0d6f1ca33cb575494cb63fb",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          151,
+          false,
+          "mod_doc"
+        ],
+        [
+          269,
+          false,
+          "mod_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/fidelity.json",
+      "source_sha256": "aa6a79b384042c0f00641f74456fec7af04873e269b3e6336f381c2ef4f5083e",
+      "source_lines": 193,
+      "reader_sha256": "928a3f1a4dcce76cc47ea0c5305cfe10d312ee7494d2851954d90eccd9c17534",
+      "reader_lines": 176,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "LinearConstraintsConnectedFibresAllDrawings/receipt.json",
+      "source_sha256": "8f83924192e5cc8c80ea5388dc7609fce972c262b20afeb4f9f7fd559d58208b",
+      "source_lines": 5739,
+      "reader_sha256": "a958a41c014159754fe63495d9b5d30136c9e62446ced7d5d202e5743d76f78a",
+      "reader_lines": 5188,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "1f7836825380f81bd40db0a14d0e5f81f36e344e16b3d2a041ab3363db23c317",
+      "source_lines": 146,
+      "reader_sha256": "e41644e2be6c91c7537b164196ac709e8d66f221fa44de3713aae10e76a28a46",
+      "reader_lines": 148,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "de5aa69d15d59ba66979323d0ea4c33fbc745058294a2828a749cbb11a9a069f",
+      "source_lines": 373,
+      "reader_sha256": "056979f0a497a9fec2af69cc085c9ac8d72ffb363cfb887b9a9b9f89f0a4d56a",
+      "reader_lines": 374,
+      "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "e4db92d0d0af780387bafbd9db1ec4ac93eb53021ab9b31c36f8cb7fb3be3573",
+      "source_lines": 64,
+      "reader_sha256": "adcdfcb7e0ed3a484ee87311ddbbe44b7b71c0767718f35f27933f5faf49fcb0",
+      "reader_lines": 66,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

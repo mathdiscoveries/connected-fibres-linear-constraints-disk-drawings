@@ -1,0 +1,1225 @@
+'LinearConstraintsConnectedFibresAllDrawings.linear_constraints_connected_fibres' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.log_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.log_unique_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_log_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.logIncr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exp_logIncr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_logIncr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_log_of_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_isLogOn_starConvex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_isLogOn_glue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.no_log_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cell_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.isClosed_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.mem_underlyingSpace_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cell_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.face_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.face_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_face_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.bary_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.bary_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.vx_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.vx_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.vx_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.vx_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.eq_vx_of_mem_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.not_mem_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.ζ_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.no_log' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.lineMap_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.edge_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.continuous_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.inc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.continuousOn_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_log_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_log_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exp_inc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.inc_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.inc_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.continuousOn_inc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_log_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.pos_mem_nhds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_maxFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.IsMaxFace.cell_mem_nhds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.isClosed_coneSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sum_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.lt_of_mem_coneSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cone_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.vx_mem_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_log_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_inner_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.card_maxFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.card_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.isMaxFace_of_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.norm_lt_of_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.triTurn_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.triTurn_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_page' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.bary_mem_page' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.bary_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.const_of_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.pair_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.loopTurn_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.loopTurn_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.not_mem_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.not_mem_pairs_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.loopTurn_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.page_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.page_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_apex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exists_second_apex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.offWalk_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.vertex_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.vx_mem_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.exp_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.continuousOn_turn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.turn_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.mem_support_of_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.turn_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.turn_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.turn_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.DiskChart.triangles_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_swap'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.plane_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.inner_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.aff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.aff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.aff_combo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_aff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_aff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_aff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_eq_aff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.areaNormal_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_self_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_self_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.area_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.area_four_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_combo_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_combo_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.aff_eq_zero_of_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.aff_pos_of_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.signedArea_pos_of_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.mem_interior_of_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next_next_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.next_prev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.prev_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.p_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.isCompact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.p_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.area_nonneg_of_cyc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.cyc_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.area_next_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.area_next_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.exists_off_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.interior_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.no_alternation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.neighbours_opposite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.mem_carrier_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.mem_interior_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.not_mem_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.edges_meet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.exists_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.Tri.rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.Tri.swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.Tri.card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.Tri.adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.exists_tri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.exists_tri_of_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.exists_second' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.apex_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.apex_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.tri_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.bd_of_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.exists_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.interior_of_not_bd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.boundary_apex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.TriangulatedDisk.interior_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_continuous_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.expSum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.log_expSum_gradient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.log_expSum_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_expSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_expMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_weights_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.IsWalk.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_isWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Harmonic.eq_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Harmonic.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Harmonic.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Harmonic.exists_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Harmonic.lt_of_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Harmonic.le_of_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Harmonic.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.isUnit_walkMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.harmonic_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.hit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.hit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.harmonicPos_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.harmonic_aff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.harmonicPos_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.eq_harmonicPos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_walk_tilt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_harmonicPos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Reach.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Reach.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Reach.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Reach.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Reach.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Reach.right_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.adj_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.reach_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.drawnAff_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.reach_boundary_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.harmonic_drawnAff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.reach_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.reach_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.reach_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_neg_neighbour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.not_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.no_zero_triangle_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.no_zero_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.opposite_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.drawn_nondegenerate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.drawn_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.drawn_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.toC_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.dirC_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.angle_arg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exp_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_int_of_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.angle_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.angle_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cang_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cang_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cang_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cang_zero_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cang_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cang_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.triAngle_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cross_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.opposite_of_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.angle_of_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.angle_sum_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.triAngle_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.triAngle_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.triAngle_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.triAngle_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.triAngle_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.boundary_angle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.boundary_cang' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_plMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.isCompact_underlyingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.MarkedConvexPolygon.exists_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.unique_rev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.unique_mid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.plMap_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.area_coord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.injOn_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.exists_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.triSum_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.triSum_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.triSum_triAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.cell_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.cell_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.le_triSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.local_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.vertex_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.both_sides' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.le_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.injOn_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.surjOn_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.plMap_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.mem_interior_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.edge_coords' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.bijOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.exists_homeo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.OrientedDrawing.exists_disk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.drawingMap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.mem_drawingSpace_of_oriented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.harmonic_oriented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.harmonicPos_mem_drawingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_neighbour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_isWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.drawingSpace_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_continuous_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_continuous_inverse_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sum_div_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_sum_div_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_mass'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.coefficientTuple_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_functional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.eq_of_rowSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.linearPart_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.affine_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.univ_nonempty_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.inner_wmean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.affine_wmean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.wmean_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sum_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_wmean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.raise_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.box_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.box_retarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.raise_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.line_retarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.centre_retarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_retarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.fibration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.continuous_sec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.E_sec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.continuous_defo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.E_defo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.defo_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.defo_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.defo_sec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.isSDR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.exists_SDR_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Retargeting.contractible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.wmean_mem_drawingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.wmean_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_wmean_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.retargeting_of_weights' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_constraintMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.constraintMap_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.convex_constraintBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.AdmissiblePair.n_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_retargeting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_retargeting_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cr_combo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.eq_zero_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.parallel_of_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.parallel_of_cr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.mem_maxFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.maxFace_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.maxFace_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.maxFace_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.maxFace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.maxFace_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.eq_zero_of_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.maxFace_disjoint_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.maxFace_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_exposing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_squareCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sideNormal_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.inner_sideNormal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.inner_sideNormal_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.mem_sideNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.mem_sideNormal_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_sideNormal_cr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.finrank_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.fourCases_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.fourCases_of_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.fourCases_of_lines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.fourCases_of_commonMaxFaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.commonMaxFaces_of_fourCases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.commonMaxFaces_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.opposite_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_disjoint_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.deficit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.le_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_triangle_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.not_squareCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.commonMaxFaces_of_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.toC_unitVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.unitVector_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.dirC_unitVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.norm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_unitVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exp_argumentNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.abs_argumentNear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_quot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuousAt_signedAngle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.quot_mem_of_segment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.abs_signedAngle_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.const_of_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.encard_le_of_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.drawing_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.plMap_vx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.vertex_not_mem_segment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.vertexPosition_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_ascending' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_guide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_sideNormals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sideNormal_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.guide_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_vertexPosition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exp_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.int_of_exp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.winding_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.winding_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.winding_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.winding_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.winding_encard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Inside.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.continuous_signedArea' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.slow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.side_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.onSide_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.onSide_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cr_pos_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Inside.cr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.angle_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sides_one' depends on axioms: [propext, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sides_two' depends on axioms: [propext, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sides_three' depends on axioms: [propext, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sides_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sides_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.sides_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_spirals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.edges_unique'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.of_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.edges_rot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.edges_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.edge_after' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.edge_before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.insert_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.of_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.insert_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.insert_new' does not depend on any axioms
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.mem_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.inside_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.insert_draws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cone_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.cone_draws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.exists_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_inside_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.inside_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.inside_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Pattern.joined_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_twisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_open_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.le_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.winding_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.exists_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.plane_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.inner_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.square_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.square_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.isCompact_underlyingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.exists_homeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.exists_disk_homeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.mem_underlyingSpace_complexOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.mem_sixComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.six_bijOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.square_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.six_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.sixDisk_noDividingEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.twoPoints_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.mem_diagonalComplex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.diagonal_bijOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.diagonal_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.signedArea_counterclockwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.signedArea_clockwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.polygon_with_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_polygon_of_wrong_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_polygon_of_interior_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.next_last' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.next_first_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.centre_mem_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.outside_not_mem_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.maxFace_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.maxFace_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.maxFace_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.origin_not_mem_maxFace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.coefficientTuple_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.coefficientTuple_differenceMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.coefficientTuple_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.mem_rowSpace_differenceMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_mem_rowSpace_differenceMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.commonMaxFaces_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_commonMaxFaces_differenceMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.linearPart_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.coordinate_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.linearPart_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.linearPart_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.squareCoordinates_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_squareCoordinates_repeated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.fourCases_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.fourCases_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.fourCases_centre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.fourCases_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_fourCases_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.isHurewiczFibrationOnto_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_isHurewiczFibrationOnto_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.isStrongDeformationRetraction_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_isStrongDeformationRetraction_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.unitVector_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.unitVector_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.unitVector_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.signedAngle_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.signedAngle_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.argumentNear_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.argumentNear_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.vertex_mem_underlyingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.diagonal_not_mem_underlyingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.exists_triangulatedDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_triangulatedDisk_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.noDividingEdge_sixDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_noDividingEdge_diagonalDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.vertexPosition_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.vertexPosition_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.vertexPosition_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.drawingMap_edgeMidpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.drawingMap_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.mem_drawingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.swapped_not_mem_drawingSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.exists_admissiblePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_admissiblePair_of_few_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.constraintMap_sixDrawing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.constraintMap_sixDrawing_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.zero_mem_constraintBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.one_not_mem_constraintBase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.isSideNormalAt_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_isSideNormalAt_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_isSideNormalAt_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.exists_sideNormals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.sixDrawing_mem_directedDrawings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.sixDrawing_not_mem_directedDrawings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.exists_guidePath' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.not_guidePath_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.totalTurn_sixGuide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.totalTurn_sixGuide_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.windingFunction_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.windingFunction_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.windingFunction_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.linear_constraints_connected_fibres_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.part_two_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.part_three_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.part_five_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.extremePoints_subset_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.signedArea_next_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LinearConstraintsConnectedFibresAllDrawings.Sanity.listed_mem_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

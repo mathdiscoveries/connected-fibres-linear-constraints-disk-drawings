@@ -1,0 +1,133 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Connected fibres of linear constraints on disk drawings",
+  "description": "For k, s >= 1 let L map the positions of k plane points linearly to R^s. For a triangulated disk with boundary prescribed by a convex polygon P, no dividing edge, and k distinct interior vertices, L prescribes linear data of the straight-line drawings in P. All nonempty fibres are connected, for every such disk and every choice of the k vertices, exactly when for each tuple in the row space of L the maximal faces of P have a common point. Then drawings map to data by a Hurewicz fibration onto L((int P)^k), and preimages of convex sets are empty or contractible. Otherwise, over one relatively open set of data and for every N >= 1, some disk with k+4N-3 interior vertices has at least N components in every fibre. The maps L that work for every polygon factor through one weighted centre. One theorem, proved without external hypotheses, states all this. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/connected-fibres-linear-constraints-disk-drawings",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "graph drawing",
+    "triangulated disks",
+    "linear constraints",
+    "Hurewicz fibration",
+    "winding number",
+    "math.GT",
+    "cs.CG",
+    "math.MG",
+    "MSC 2020: 57Q15",
+    "MSC 2020: 05C10",
+    "MSC 2020: 52A10"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25784803",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/connected-fibres-linear-constraints-disk-drawings",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2204.10831",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1910.03070",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1112/plms/s3-13.1.743",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0025-5718-02-01466-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0377-0427(98)00202-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/1969263",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9947-1973-0322891-3",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0040-9383(84)90037-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1910.00240",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1090/S0002-9947-1978-0461510-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://openresearch.okstate.edu/bitstreams/d50f4bd4-79ed-4bc5-aa5a-207ef8db4c35/download",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2106.14086",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1145/502783.502784",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2204.10833",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1142/S0129054106004261",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1802.06699",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1308.3370",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2311.14516",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}
