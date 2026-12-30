@@ -38,7 +38,7 @@ sources:
       - "Yanwen Luo"
     id: "https://arxiv.org/abs/1910.03070"
     type: paper
-    location: "Theorem 3.5"
+    location: "2019 preprint, Section 2.1 and Theorem 3.5"
     relationship: adapts
     author_endorsement: n/a
     note: "For a given straight-line triangulation of a convex polygon, Theorem 3.5 gives contractibility of the space of drawings fixing its boundary. Its proof interpolates between the weights of Tutte's method, with mean value coordinates as a continuous choice of weights. The library theorem exists_paths interpolates between weights in the same way, with another continuous choice (exists_weights). Parts 1 and 2 of linear_constraints_connected_fibres with k = 1 and L = 0 give the contractibility for every triangulation without dividing edge that has an interior vertex. Part 2 is needed because Part 1 allows an empty space, which the section in Part 2 excludes. Theorem 1.1, on polygons that are not convex, is not treated here."
@@ -50,7 +50,7 @@ sources:
     location: "Proceedings of the London Mathematical Society s3-13 (1963), 743-767"
     relationship: adapts
     author_endorsement: n/a
-    note: "Introduces the linear-system method for straight-line embeddings of 3-connected planar graphs with a fixed convex outer face. For triangulated disks with boundary prescribed by a convex polygon, no dividing edge and at least one interior vertex, the library adapts this linear-system construction in its weighted form (walkMatrix, hit and harmonicPos): harmonicPos_mem_drawingSpace proves directly from the abstract complex that the solution for positive weights on all neighbours of each interior vertex, zero elsewhere and summing to one at each interior vertex, gives a drawing, and exists_paths applies harmonicPos to linearly interpolated weights from exists_weights. Floater extended the method to positive-weight convex combination mappings of triangulations with marked convex boundaries, which the companion paper invokes. The article was not read. The method is used as quoted in Luo, Section 2.1 (arXiv:1910.03070)."
+    note: "Introduces the linear-system method for straight-line embeddings of 3-connected planar graphs with a fixed convex outer face. For triangulated disks with boundary prescribed by a convex polygon, no dividing edge and at least one interior vertex, the library adapts this linear-system construction in its weighted form (walkMatrix, hit and harmonicPos): harmonicPos_mem_drawingSpace proves directly from the abstract complex that the solution for positive weights on all neighbours of each interior vertex, zero elsewhere and summing to one at each interior vertex, gives a drawing, and exists_paths applies harmonicPos to linearly interpolated weights from exists_weights. Floater extended the method to positive-weight convex combination mappings of triangulations with marked convex boundaries, which the companion paper invokes. The article was not read. We use the method as quoted in Luo (2019 preprint, arXiv:1910.03070), Section 2.1."
   - title: "One-to-one piecewise linear mappings over triangulations"
     authors:
       - "Michael S. Floater"
